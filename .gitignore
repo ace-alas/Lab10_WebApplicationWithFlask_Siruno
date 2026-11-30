@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+instance/
+*.db
+.ipynb_checkpoints/
+.vscode/
+.env
+kaggle.json
